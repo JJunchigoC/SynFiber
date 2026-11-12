@@ -1,6 +1,6 @@
 <div align="center">
 
-# Synthetic geometric supervision for segmenting, tracing and counting natural fibers in smartphone images
+# SynFiber
 
 ### Synthetic geometric supervision for segmenting, tracing and counting natural fibers in smartphone images
 
