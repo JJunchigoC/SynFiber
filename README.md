@@ -1,6 +1,6 @@
 <div align="center">
 
-# CottonCross
+# Synthetic geometric supervision for segmenting, tracing and counting natural fibers in smartphone images
 
 ### Synthetic geometric supervision for segmenting, tracing and counting natural fibers in smartphone images
 
