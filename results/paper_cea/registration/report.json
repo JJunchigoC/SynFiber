@@ -1,0 +1,357 @@
+{
+  "figure": "docs/figures/Figure_registration.pdf",
+  "width_mm": 155.0,
+  "height_mm": 150.0,
+  "linker": {
+    "source": "cottoncross/linking.py",
+    "sha256": "bf8af70a67c788340a1b90df507f3bd0eb88298c384053e128285b4aab027ef5",
+    "method": "angle_joint",
+    "costs": {
+      "angle": 1.0,
+      "embedding": 0.6,
+      "intensity": 0.25,
+      "support": 0.2,
+      "overlap": 0.0,
+      "moments": 0.1,
+      "unmatched": 0.9
+    },
+    "angle_limit": 40.0,
+    "margin_threshold": 0.0
+  },
+  "examples": {
+    "x": {
+      "title": "X crossing",
+      "fibers": 2,
+      "traces": 2,
+      "junction_degrees": [
+        4
+      ],
+      "margins": [
+        1.8
+      ]
+    },
+    "acute": {
+      "title": "Acute crossing",
+      "fibers": 2,
+      "traces": 2,
+      "junction_degrees": [
+        4
+      ],
+      "margins": [
+        1.8
+      ]
+    },
+    "repeat": {
+      "title": "Repeated crossing",
+      "fibers": 2,
+      "traces": 2,
+      "junction_degrees": [
+        4,
+        4
+      ],
+      "margins": [
+        1.7589,
+        1.7489
+      ]
+    },
+    "loop": {
+      "title": "Self-crossing loop",
+      "fibers": 1,
+      "traces": 1,
+      "junction_degrees": [
+        4
+      ],
+      "margins": [
+        1.1746
+      ]
+    },
+    "end": {
+      "title": "Fiber end at fiber",
+      "fibers": 2,
+      "traces": 2,
+      "junction_degrees": [
+        3
+      ],
+      "margins": [
+        1.8
+      ]
+    },
+    "hub": {
+      "title": "Three-fiber hub",
+      "fibers": 3,
+      "traces": 3,
+      "junction_degrees": [
+        6
+      ],
+      "margins": [
+        1.7117
+      ]
+    },
+    "shared": {
+      "title": "Shared strand",
+      "fibers": 2,
+      "traces": 3,
+      "junction_degrees": [
+        3,
+        3
+      ],
+      "margins": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "acute_checks": {
+    "acute_without_peak": {
+      "regions": 2,
+      "traces": 4
+    }
+  },
+  "acute_junction": {
+    "cost": [
+      [
+        null,
+        0.9222,
+        0.0,
+        null
+      ],
+      [
+        0.9222,
+        null,
+        null,
+        0.0
+      ],
+      [
+        0.0,
+        null,
+        null,
+        0.8889
+      ],
+      [
+        null,
+        0.0,
+        0.8889,
+        null
+      ]
+    ],
+    "solutions": [
+      {
+        "cost": 0.0,
+        "pairs": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "unmatched": []
+      },
+      {
+        "cost": 1.8,
+        "pairs": [
+          [
+            0,
+            2
+          ]
+        ],
+        "unmatched": [
+          1,
+          3
+        ]
+      },
+      {
+        "cost": 1.8,
+        "pairs": [
+          [
+            1,
+            3
+          ]
+        ],
+        "unmatched": [
+          0,
+          2
+        ]
+      },
+      {
+        "cost": 1.8111,
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "unmatched": []
+      }
+    ],
+    "margin": 1.8
+  },
+  "archived_pairing": {
+    "all": {
+      "per_seed": [
+        0.8660436137071651,
+        0.8751545117428925,
+        0.8641744548286604
+      ],
+      "mean": 0.8684575267595727,
+      "sd": 0.00587457612329449,
+      "committed_per_seed": [
+        1605,
+        1618,
+        1605
+      ]
+    },
+    "random": {
+      "per_seed": [
+        0.8626373626373627,
+        0.8880733944954129,
+        0.8633093525179856
+      ],
+      "mean": 0.8713400365502538,
+      "sd": 0.014495407675899675,
+      "committed_per_seed": [
+        546,
+        545,
+        556
+      ]
+    },
+    "multi_cross": {
+      "per_seed": [
+        0.8459616985845129,
+        0.857379767827529,
+        0.8401673640167364
+      ],
+      "mean": 0.8478362768095927,
+      "sd": 0.008757981723999232,
+      "committed_per_seed": [
+        1201,
+        1206,
+        1195
+      ]
+    },
+    "multi": {
+      "per_seed": [
+        0.9011976047904192,
+        0.9050445103857567,
+        0.9166666666666666
+      ],
+      "mean": 0.9076362606142808,
+      "sd": 0.008053623145397601,
+      "committed_per_seed": [
+        334,
+        337,
+        324
+      ]
+    },
+    "near_miss": {
+      "per_seed": [
+        0.9384615384615385,
+        0.8970588235294118,
+        0.9242424242424242
+      ],
+      "mean": 0.9199209287444582,
+      "sd": 0.021036936408183146,
+      "committed_per_seed": [
+        65,
+        68,
+        66
+      ]
+    },
+    "few_cross": {
+      "per_seed": [
+        0.9257425742574258,
+        0.9271844660194175,
+        0.9341463414634147
+      ],
+      "mean": 0.929024460580086,
+      "sd": 0.004493885935421684,
+      "committed_per_seed": [
+        404,
+        412,
+        410
+      ]
+    },
+    "cross": {
+      "per_seed": [
+        0.9012345679012346,
+        0.9291666666666667,
+        0.9300411522633745
+      ],
+      "mean": 0.9201474622770919,
+      "sd": 0.01638488210268736,
+      "committed_per_seed": [
+        243,
+        240,
+        243
+      ]
+    },
+    "parallel": {
+      "per_seed": [
+        0.6705882352941176,
+        0.6593406593406593,
+        0.6741573033707865
+      ],
+      "mean": 0.6680287326685211,
+      "sd": 0.007732821305752651,
+      "committed_per_seed": [
+        85,
+        91,
+        89
+      ]
+    },
+    "orthogonal": {
+      "per_seed": [
+        0.9212598425196851,
+        0.9444444444444444,
+        0.8976377952755905
+      ],
+      "mean": 0.9211140274132399,
+      "sd": 0.02340366527144827,
+      "committed_per_seed": [
+        127,
+        126,
+        127
+      ]
+    },
+    "acute": {
+      "per_seed": [
+        0.8,
+        0.7772511848341233,
+        0.745
+      ],
+      "mean": 0.7740837282780411,
+      "sd": 0.027636472021153536,
+      "committed_per_seed": [
+        205,
+        211,
+        200
+      ]
+    },
+    "instance_f1": {
+      "per_seed": [
+        0.5952697315971299,
+        0.6042054830982166,
+        0.5760534429599178
+      ],
+      "mean": 0.591842885885088,
+      "sd": 0.01438547165155533,
+      "committed_per_seed": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "archived_sources": {
+    "results/bcfxnet_s42/segmentation/per_image.json": "13a6fddbe2e7d18a5aadfbb1f776e73727ce17a14066e188161c7534176341ea",
+    "results/bcfxnet_s43/segmentation/per_image.json": "7cfe70bfe2b685b1f1115371d86ca5f03796eaf26ccc86549d32dc84df5e4bd3",
+    "results/bcfxnet_s44/segmentation/per_image.json": "ef835ebba4d6f1ee37d8501c2e5f5cdaef7c633c9725bf065cf001fbee539448"
+  },
+  "scope": "Synthetic test canvases of the retained 18-channel benchmark; angle_joint linker without embeddings or abstention. Not a real-photograph result."
+}

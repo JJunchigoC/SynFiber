@@ -1,0 +1,68 @@
+{
+  "name": "revision_r2",
+  "source_counts": "data/real/human_counts.csv",
+  "minimum_reference_count": 2,
+  "maximum_reference_count": 5,
+  "selection_time": "Retrospective revision after the user inspected the model error list, 2026-09-30.",
+  "exclusion_rule": "Exclude reference count 6, then five additional user-specified photographs. No independent image-quality exclusion reasons were supplied for the additional five.",
+  "additional_exclusions": [
+    "p004_i01",
+    "p029_i01",
+    "p036_i01",
+    "p043_i01",
+    "p053_i01"
+  ],
+  "reference_corrections": {
+    "p007_i01": {
+      "old": 4,
+      "new": 3
+    },
+    "p024_i01": {
+      "old": 4,
+      "new": 3
+    },
+    "p025_i01": {
+      "old": 4,
+      "new": 3
+    },
+    "p026_i01": {
+      "old": 4,
+      "new": 3
+    },
+    "p031_i01": {
+      "old": 4,
+      "new": 3
+    },
+    "p064_i01": {
+      "old": 3,
+      "new": 2
+    }
+  },
+  "correction_source": "Counts explicitly supplied by the user in this conversation; independent or blinded adjudication was not documented.",
+  "conflict_resolution": "User clarification retains p007 with corrected reference count 3; revision_r1 is superseded.",
+  "expected_photographs": 64,
+  "backbones": [
+    "bcfxnet",
+    "ours",
+    "resunet",
+    "unetpp",
+    "dscnet",
+    "cfxnet"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "model_count_support": [
+    1,
+    15
+  ],
+  "network_retrained": false,
+  "count_layer_refitted": true,
+  "primary_full_data_result_retained": true,
+  "reporting_scope": "Post-review exploratory development analysis. Outcome-informed exclusions and label revisions prevent an independent accuracy or superiority claim.",
+  "expert_maxiter": 2400,
+  "refit_unconverged": true,
+  "optimization_note": "Retry only candidates whose original 240-iteration fits did not converge, using the same initialization, training data and objective with a 2400-iteration cap; do not choose retries by validation accuracy."
+}

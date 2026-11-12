@@ -1,0 +1,443 @@
+{
+  "selection": "Visually selected local crops after comparison of 36 candidate regions in four test-group photographs; favorable local behaviors, not a representative performance estimate; identical crops and seed 42 across learned methods.",
+  "reviewed_image_ids": [
+    "p071_i01",
+    "p072_i01",
+    "p073_i01",
+    "p062_i01"
+  ],
+  "images": [
+    {
+      "id": "p071_i01",
+      "split": "test",
+      "xyxy": [
+        808,
+        694,
+        1192,
+        1078
+      ],
+      "source_sha256": "bab9d6d01df345e0b21236512eb76c702a623cb2791d9b239aa09696b22fee9f",
+      "detail_xyxy_in_crop": [
+        80,
+        224,
+        272,
+        352
+      ],
+      "illustrated_behavior": "Continuous thin-fiber tracing"
+    },
+    {
+      "id": "p072_i01",
+      "split": "test",
+      "xyxy": [
+        750,
+        732,
+        1134,
+        1116
+      ],
+      "source_sha256": "4c3b8919b6ecba10389e724a52b3f1a12d53e94759e88efcce0965b1849790cf",
+      "detail_xyxy_in_crop": [
+        160,
+        240,
+        352,
+        368
+      ],
+      "illustrated_behavior": "Crossing with a faint branch"
+    },
+    {
+      "id": "p062_i01",
+      "split": "test",
+      "xyxy": [
+        865,
+        694,
+        1249,
+        1078
+      ],
+      "source_sha256": "a3d49309945523ac6cc329e37417f0913538c74fbfbca6cc0da614c16ba6eb56",
+      "detail_xyxy_in_crop": [
+        64,
+        192,
+        256,
+        320
+      ],
+      "illustrated_behavior": "Fine curved-segment recovery"
+    }
+  ],
+  "metric_use": false,
+  "prediction_cache_sha256": {
+    "p071_i01_x808_y694_w384_h384_bcfxnet.npz": "0bf165c90eb1636de657a847028c1ce5f24988a3c5a36a029e26a219eb8c7458",
+    "p071_i01_x808_y694_w384_h384_resunet.npz": "4121968fcd94cf3b0e388d6a91d2be5914ba7a495dc923e94aff643923357b3d",
+    "p071_i01_x808_y694_w384_h384_cfxnet.npz": "5a511c2110f9fe7e17dbe395384c7a8bb20ca655807fe459fd8df9ee7d23c81c",
+    "p071_i01_x808_y694_w384_h384_classical.npz": "2e9155e593d2f01db4e02894be14da0282e1e8f0c60b91f5fb441a69500ba9e8",
+    "p072_i01_x750_y732_w384_h384_bcfxnet.npz": "532067411bb2cbbe4c9be1cf395b2b5f18d8ab6d41927a8bdef4895313da8c2b",
+    "p072_i01_x750_y732_w384_h384_resunet.npz": "c3006288cf0f848f81388556c750e7fdfe1e2597cdae3c67d5dbfb26fb011e34",
+    "p072_i01_x750_y732_w384_h384_cfxnet.npz": "487e3489c811ef90a30790c884685b20764af517aaa802e2582f9fa4ab6316a5",
+    "p072_i01_x750_y732_w384_h384_classical.npz": "46f0adefe6aee7443bbfb75c02940bd21a09954e56c2b529b2a61141063da89e",
+    "p062_i01_x865_y694_w384_h384_bcfxnet.npz": "64b9b8ae005d012e483a5067368ac42862c457f1abe4e978f9dd79b66e9289c1",
+    "p062_i01_x865_y694_w384_h384_resunet.npz": "c1cd8d3063a61772365693b8efe77f2560ae2324aa86d57fede88e7b6ee8601f",
+    "p062_i01_x865_y694_w384_h384_cfxnet.npz": "480112d9e86fbf234fb282f9ba9e26c15474509faf24d8b443e8bc5034435518",
+    "p062_i01_x865_y694_w384_h384_classical.npz": "76ecb8688df7dd266d869bfc0bdbe4e65853a9346cf815b8bdb27ab8a9fde5b3"
+  },
+  "display": {
+    "full_view": "cyan foreground overlay, alpha 0.9",
+    "detail": "unmodified binary masks, black foreground on white",
+    "detail_size_px": [
+      192,
+      128
+    ],
+    "linear_magnification": 2,
+    "threshold": 0.5
+  },
+  "reviewed_regions": [
+    {
+      "id": "p071_i01",
+      "xyxy": [
+        808,
+        694,
+        1192,
+        1078
+      ]
+    },
+    {
+      "id": "p071_i01",
+      "xyxy": [
+        904,
+        694,
+        1288,
+        1078
+      ]
+    },
+    {
+      "id": "p071_i01",
+      "xyxy": [
+        1000,
+        694,
+        1384,
+        1078
+      ]
+    },
+    {
+      "id": "p071_i01",
+      "xyxy": [
+        808,
+        790,
+        1192,
+        1174
+      ]
+    },
+    {
+      "id": "p071_i01",
+      "xyxy": [
+        904,
+        790,
+        1288,
+        1174
+      ]
+    },
+    {
+      "id": "p071_i01",
+      "xyxy": [
+        1000,
+        790,
+        1384,
+        1174
+      ]
+    },
+    {
+      "id": "p071_i01",
+      "xyxy": [
+        808,
+        886,
+        1192,
+        1270
+      ]
+    },
+    {
+      "id": "p071_i01",
+      "xyxy": [
+        904,
+        886,
+        1288,
+        1270
+      ]
+    },
+    {
+      "id": "p071_i01",
+      "xyxy": [
+        1000,
+        886,
+        1384,
+        1270
+      ]
+    },
+    {
+      "id": "p072_i01",
+      "xyxy": [
+        654,
+        732,
+        1038,
+        1116
+      ]
+    },
+    {
+      "id": "p072_i01",
+      "xyxy": [
+        750,
+        732,
+        1134,
+        1116
+      ]
+    },
+    {
+      "id": "p072_i01",
+      "xyxy": [
+        846,
+        732,
+        1230,
+        1116
+      ]
+    },
+    {
+      "id": "p072_i01",
+      "xyxy": [
+        654,
+        828,
+        1038,
+        1212
+      ]
+    },
+    {
+      "id": "p072_i01",
+      "xyxy": [
+        750,
+        828,
+        1134,
+        1212
+      ]
+    },
+    {
+      "id": "p072_i01",
+      "xyxy": [
+        846,
+        828,
+        1230,
+        1212
+      ]
+    },
+    {
+      "id": "p072_i01",
+      "xyxy": [
+        654,
+        924,
+        1038,
+        1308
+      ]
+    },
+    {
+      "id": "p072_i01",
+      "xyxy": [
+        750,
+        924,
+        1134,
+        1308
+      ]
+    },
+    {
+      "id": "p072_i01",
+      "xyxy": [
+        846,
+        924,
+        1230,
+        1308
+      ]
+    },
+    {
+      "id": "p073_i01",
+      "xyxy": [
+        653,
+        771,
+        1037,
+        1155
+      ]
+    },
+    {
+      "id": "p073_i01",
+      "xyxy": [
+        749,
+        771,
+        1133,
+        1155
+      ]
+    },
+    {
+      "id": "p073_i01",
+      "xyxy": [
+        845,
+        771,
+        1229,
+        1155
+      ]
+    },
+    {
+      "id": "p073_i01",
+      "xyxy": [
+        653,
+        867,
+        1037,
+        1251
+      ]
+    },
+    {
+      "id": "p073_i01",
+      "xyxy": [
+        749,
+        867,
+        1133,
+        1251
+      ]
+    },
+    {
+      "id": "p073_i01",
+      "xyxy": [
+        845,
+        867,
+        1229,
+        1251
+      ]
+    },
+    {
+      "id": "p073_i01",
+      "xyxy": [
+        653,
+        963,
+        1037,
+        1347
+      ]
+    },
+    {
+      "id": "p073_i01",
+      "xyxy": [
+        749,
+        963,
+        1133,
+        1347
+      ]
+    },
+    {
+      "id": "p073_i01",
+      "xyxy": [
+        845,
+        963,
+        1229,
+        1347
+      ]
+    },
+    {
+      "id": "p062_i01",
+      "xyxy": [
+        769,
+        694,
+        1153,
+        1078
+      ]
+    },
+    {
+      "id": "p062_i01",
+      "xyxy": [
+        865,
+        694,
+        1249,
+        1078
+      ]
+    },
+    {
+      "id": "p062_i01",
+      "xyxy": [
+        961,
+        694,
+        1345,
+        1078
+      ]
+    },
+    {
+      "id": "p062_i01",
+      "xyxy": [
+        769,
+        790,
+        1153,
+        1174
+      ]
+    },
+    {
+      "id": "p062_i01",
+      "xyxy": [
+        865,
+        790,
+        1249,
+        1174
+      ]
+    },
+    {
+      "id": "p062_i01",
+      "xyxy": [
+        961,
+        790,
+        1345,
+        1174
+      ]
+    },
+    {
+      "id": "p062_i01",
+      "xyxy": [
+        769,
+        886,
+        1153,
+        1270
+      ]
+    },
+    {
+      "id": "p062_i01",
+      "xyxy": [
+        865,
+        886,
+        1249,
+        1270
+      ]
+    },
+    {
+      "id": "p062_i01",
+      "xyxy": [
+        961,
+        886,
+        1345,
+        1270
+      ]
+    }
+  ],
+  "artwork": {
+    "name": "Figure_S1_natural_fibers",
+    "type": "combination",
+    "width_mm": 190.0,
+    "height_mm": 203.2,
+    "tiff_dpi": 600,
+    "pdf_fonts": "embedded TrueType",
+    "sha256": "241056bf0297d89407b33ce0124ed77787fd42cd759f9023dfd4a29349840f37"
+  },
+  "comparisons": [
+    "BCFX-Net follows the thin visible trajectory across the crop, while ResUNet is fragmented and CFX-Net provides little foreground response; the classical method also follows the trajectory.",
+    "BCFX-Net retains the crossing and more of the faint right branch than ResUNet, with fewer adjacent parallel responses near the junction than CFX-Net. Some gaps remain away from the junction.",
+    "BCFX-Net retains the lower thin curved segment where ResUNet is interrupted and CFX-Net is truncated; the classical method also preserves this segment."
+  ],
+  "validation": {
+    "selected_masks_match_review_predictions": true,
+    "selected_test_images": 3,
+    "reviewed_regions": 36,
+    "pdf_render_checked": true,
+    "pdf_fonts_embedded": true,
+    "tiff_dpi": 600,
+    "tiff_pixels": [
+      4488,
+      4800
+    ],
+    "main_figure_unchanged": true
+  }
+}

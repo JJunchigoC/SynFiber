@@ -1,0 +1,29 @@
+{
+  "generation_order": "label first, image rendered from label",
+  "background_carrier_split": "train only",
+  "staple_pixels": 710.0331190552248,
+  "nominal_staple_mm": 35.0,
+  "arm_pixels": 56.0,
+  "canvas": 384,
+  "plate_canvas": 1024,
+  "counts": [
+    2,
+    0,
+    0
+  ],
+  "plate_count": 0,
+  "seed": 20261016,
+  "carrier_probability": 0.75,
+  "equal_length": true,
+  "require_complete": true,
+  "interference": {
+    "distractors": "0-3 per 100k px2, 16-200 px of arc, unlabelled",
+    "faded_stretches": "0-2 per fiber, labels kept"
+  },
+  "complete_crossing_guarantee": {
+    "rule": "intersection interior by margin AND all four arms >= arm_pixels of arc length inside the canvas",
+    "satisfied": 1,
+    "of": 1
+  },
+  "label_semantics": "projected 2D centerline geometry; depth order is rendered but not exported as a physical contact claim"
+}

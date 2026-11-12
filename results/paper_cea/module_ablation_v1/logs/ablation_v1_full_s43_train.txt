@@ -1,0 +1,8 @@
+[bcfxnet] 4.97M params, 4096 synthetic canvases, device=cuda
+  step 400/2400 val=0.7947 (mask 0.8603, center 0.7291) loss=0.7502 286s
+  step 800/2400 val=0.8417 (mask 0.8938, center 0.7896) loss=0.6791 577s
+  step 1200/2400 val=0.8650 (mask 0.9121, center 0.8179) loss=0.6008 853s
+  step 1600/2400 val=0.8758 (mask 0.9215, center 0.8302) loss=0.5184 1127s
+  step 2000/2400 val=0.8816 (mask 0.9275, center 0.8358) loss=0.4777 1409s
+  step 2400/2400 val=0.8858 (mask 0.9317, center 0.8400) loss=0.3628 1647s
+[bcfxnet] done in 27.5 min, best val 0.8858

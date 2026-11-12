@@ -1,0 +1,5 @@
+*.py text eol=lf
+*.tex text eol=lf
+*.md text eol=lf
+*.bib text eol=lf
+data/real/human_counts.csv text eol=crlf

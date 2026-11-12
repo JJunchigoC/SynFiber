@@ -1,0 +1,41 @@
+{
+ "split": "val",
+ "model": "bcfxnet",
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "reasons": [
+  "centerline gap, no branch point",
+  "three-port junction",
+  "four-port junction 6-12 px away",
+  "junction with two or fewer ports",
+  "no skeleton within 6 px",
+  "other"
+ ],
+ "pooled_over_seeds": {
+  "retained": {
+   "centerline gap, no branch point": 402,
+   "three-port junction": 309,
+   "four-port junction 6-12 px away": 98,
+   "junction with two or fewer ports": 122,
+   "no skeleton within 6 px": 0,
+   "other": 34,
+   "total": 1833,
+   "with_peak": 647,
+   "clipped": 310
+  },
+  "+shared": {
+   "centerline gap, no branch point": 362,
+   "three-port junction": 221,
+   "four-port junction 6-12 px away": 91,
+   "junction with two or fewer ports": 53,
+   "no skeleton within 6 px": 0,
+   "other": 80,
+   "total": 1833,
+   "with_peak": 461,
+   "clipped": 267
+  }
+ }
+}

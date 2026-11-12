@@ -1,0 +1,117 @@
+{
+  "source_backup": "C:\\Users\\jjiang38\\Desktop\\Junchi\\Crossing\\CottonCross_backup_v1",
+  "source_tree": "16439b10d22417f277e7b2b951c2894b6e1f271a",
+  "current_backup": "C:\\Users\\jjiang38\\Desktop\\Junchi\\Crossing\\CottonCross_before_v1_restore_20261016",
+  "date": "2026-10-16",
+  "restored_models": [
+    "bcfxnet",
+    "resunet",
+    "cfxnet"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "sources": {
+    "cottoncross/__init__.py": {
+      "original_sha256": "8622c906765baeb7dccc32f1fa94cd6b950b24b99c49f748cb660f23081dde86",
+      "source": "matching historical provenance"
+    },
+    "cottoncross/common.py": {
+      "original_sha256": "eb2af3ea2513c03ddea372fcb00700c95403275d7c4719ec041a41f98d14b1fe",
+      "source": "matching historical provenance"
+    },
+    "cottoncross/background.py": {
+      "original_sha256": "5d92a5d509977715247c651705dcc9c4ed55e03dd0f677e3b19f47639083176c",
+      "source": "matching historical provenance"
+    },
+    "cottoncross/models.py": {
+      "original_sha256": "4ef227e3f9d546d0fee694e0473a718c09a5250fe29e279b59f1983e4d662b8e",
+      "source": "saved Git tree 16439b10d22417f277e7b2b951c2894b6e1f271a"
+    },
+    "cottoncross/losses.py": {
+      "original_sha256": "44921dd9286ed9f086d3355918aec28e46a07612ed7b72a29d1605415f9476a3",
+      "source": "saved Git tree 16439b10d22417f277e7b2b951c2894b6e1f271a"
+    },
+    "cottoncross/dataset.py": {
+      "original_sha256": "84d49b8e2aa8b68f61c9a4f54aeb08b960a2d2378745993ceceba346cd2d3b17",
+      "source": "saved Git tree 16439b10d22417f277e7b2b951c2894b6e1f271a"
+    },
+    "cottoncross/trainer.py": {
+      "original_sha256": "0e387c6acc3cc69f0301f538a2006fa0a3688c4be74f6f1b305090792836b728",
+      "source": "saved Git tree 16439b10d22417f277e7b2b951c2894b6e1f271a"
+    },
+    "cottoncross/predict.py": {
+      "original_sha256": "7fabcec58dff260abd9dab516b47f52726014006eda25ab74e5fd5607c4c2bb4",
+      "source": "matching historical provenance"
+    },
+    "cottoncross/metrics.py": {
+      "original_sha256": "90b2d97f00de494cc839e5fda0cb1819ec494da22817af3e08e547252a6c95ab",
+      "source": "matching historical provenance"
+    },
+    "cottoncross/evaluate.py": {
+      "original_sha256": "fc94ac9d02e0cef6ccf0d4e1cb89798379783888d5ca17f6de8ed17af2bb2d18",
+      "source": "matching historical provenance"
+    },
+    "cottoncross/calibrate.py": {
+      "original_sha256": "9eca017769c76eefbfeff2fb17d711bed540f597201daa82f771eb076a74ab27",
+      "source": "matching historical provenance"
+    },
+    "cottoncross/linking.py": {
+      "original_sha256": "bf8af70a67c788340a1b90df507f3bd0eb88298c384053e128285b4aab027ef5",
+      "source": "matching historical provenance"
+    },
+    "cottoncross/topology.py": {
+      "original_sha256": "cd9597b71ac442144d69a8d95bbffe6ef3b8d651efc8f49347fcb0350f41bd58",
+      "source": "matching historical provenance"
+    },
+    "cottoncross/artifacts.py": {
+      "original_sha256": "cefc8f1dbb8212bbd2c408de5e4f2a2fce5c07c98dd4059ae5d8182e8f31e580",
+      "source": "matching historical provenance"
+    },
+    "cottoncross/synthgen.py": {
+      "original_sha256": "f59350962f7d465c64f7bca06e9204ff8fc997fd00bfac227871361d275e1ddb",
+      "source": "matching historical provenance"
+    }
+  },
+  "note": "Archived per-image results and weights restored; source adapted from saved 18-channel implementation. No retraining claimed.",
+  "restored_source_sha256": {
+    "cottoncross/artifacts.py": "b99eed8424c5ed62f3a10a7d3ff23f5af2ca11ca3555beeb675b83252085b34c",
+    "cottoncross/background.py": "fc5118b4e4d92818ca57087e15734093acac3306fdaf42235dd24df07219046d",
+    "cottoncross/calibrate.py": "cad60c7118ec67fbe04b4406757de592b636833eb79fd1903502d54f81e5aad2",
+    "cottoncross/common.py": "eb2af3ea2513c03ddea372fcb00700c95403275d7c4719ec041a41f98d14b1fe",
+    "cottoncross/dataset.py": "1dda87cde26a42c8d6defcb08c7ebafe89eecee6f471d1a0f90fded662399644",
+    "cottoncross/evaluate.py": "0922ab7eb9e884a36159d445ff9ef7e56aad11bbbd4396d2f44460bfe86821f8",
+    "cottoncross/linking.py": "bf8af70a67c788340a1b90df507f3bd0eb88298c384053e128285b4aab027ef5",
+    "cottoncross/losses.py": "73f5ac137d325701cca85556365f8a35d7c52378340fafce9c57d70dca97c7e7",
+    "cottoncross/metrics.py": "f935db21722e900e0c9285e50f5e99b8e14dbeef9ad789ccdf8ecf08ce55ed9a",
+    "cottoncross/models.py": "05bd93f4960be618853104ce8e790a5e038fc4586f482d20c6c7dddb3147732a",
+    "cottoncross/predict.py": "acf56147504dfb37447fdd6e6713cdb92bc09d40080caba40a1e0a4b7cbb595a",
+    "cottoncross/synthgen.py": "b9b402649e66ac7981831d50e2e5350b0377d7345271b87071942b90a392cd22",
+    "cottoncross/topology.py": "cd9597b71ac442144d69a8d95bbffe6ef3b8d651efc8f49347fcb0350f41bd58",
+    "cottoncross/trainer.py": "e3e9b9d4673e619e45d7296ae7ca7da539b4b6bace40b80c8dbbdc98fa657d21",
+    "cottoncross/__init__.py": "8622c906765baeb7dccc32f1fa94cd6b950b24b99c49f748cb660f23081dde86",
+    "scripts/01_prepare_data.py": "f59f0eb7e7adfd84259d7a08ddc05049d960ff91ce4b849f6dc81d6883f66f85",
+    "scripts/02_train.py": "1dad98e70524afbac191dc2d0b49e924dc275ba5d369023addb359111814877e",
+    "scripts/03_evaluate.py": "652a18b134e9b0bb1d0677318f66a013e8d444f55575923e288ab0add3b767f7",
+    "scripts/04_report.py": "e5745d2d4d997b6a4ed837fe5865b0e4ff6cff9311a1213ef43ad8d5a1c2241a",
+    "scripts/05_segment.py": "99607554f4c40503a3fdfa0b9f54d102577a0da02fbe2d1009baef4fc03675f3",
+    "scripts/tools/build_paper.py": "f56ea9492b3cff938fac72fbe34528d460fdc1bcc05c6b88c9b96d332364023b",
+    "tests/test_restored.py": "c89cfe975b9fa033fd1b691ad41872cd9ebe80b57eca524dddc8acc2179f4335"
+  },
+  "validation": {
+    "unit_tests": 6,
+    "original_checkpoints_strict_load": 9,
+    "historical_weight_digests_matched": 9,
+    "original_evaluations_reaggregated": 10,
+    "images_per_evaluation": 512,
+    "table_matches_historical": true,
+    "generator_training_smoke": "4 synthetic images; one GPU training step, finite loss",
+    "evaluation_smoke": "one generated image through BCFX and classical pipelines",
+    "real_image_inference_smoke": "data/real/raw/p004_i01.jpg",
+    "full_retraining_or_test_rescoring": false,
+    "manuscript_pages": 5,
+    "pdf_qa": "all pages visually inspected; no overfull or undefined-reference warnings"
+  }
+}

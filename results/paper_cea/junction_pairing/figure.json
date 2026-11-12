@@ -1,0 +1,44 @@
+{
+ "figure": "docs/figures/Figure_learned_pairing.pdf",
+ "width_mm": 155.0,
+ "height_mm": 150.0,
+ "junction": {
+  "id": "val/00001",
+  "case": "parallel",
+  "geometric": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "learned": [
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    3
+   ]
+  ]
+ },
+ "canvas": {
+  "id": "test/00173",
+  "case": "near_miss",
+  "geometric_traces": 2,
+  "learned_traces": 2,
+  "fibers": 2
+ },
+ "rules": {
+  "junction": "first validation junction in canvas order with four labelled ports where geometric matching errs and learned matching is right (seed 42)",
+  "canvas": "test canvas with the largest trajectory-F1 gain of learned over geometric pairing, seed 42, ties to the lower index"
+ },
+ "sources": {
+  "results/paper_cea/junction_pairing/val/summary.json": "0f2c91c5f7818e71461dd5a2c447e0dcacc1f5086c7a5e33025f3c9326fa7e01",
+  "results/paper_cea/junction_pairing/test/summary.json": "4ce54aacb667596aec281211854024368162d8dbbbaed48bbd2eb5c11119f89a"
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "arch": "cfxnet",
+  "base": 24,
+  "depth": 4,
+  "strip": 11,
+  "model": {},
+  "input_mode": "bgn",
+  "debris_augment": 0.5,
+  "steps": 3000,
+  "batch_size": 8,
+  "learning_rate": 0.0012,
+  "weight_decay": 0.0001,
+  "ema": 0.995,
+  "seed": 42,
+  "amp": true,
+  "validate_every": 500,
+  "num_workers": 6,
+  "weights": {
+    "mask": 1.0,
+    "center": 1.0,
+    "joint": 0.5,
+    "topology": 0.3,
+    "orientation": 0.15,
+    "multiplicity": 0.4,
+    "endpoint": 1.0,
+    "embedding": 0.2,
+    "deep": 0.2,
+    "interference": 0.0,
+    "tangent": 0.1
+  },
+  "synth": "data/synth_train"
+}

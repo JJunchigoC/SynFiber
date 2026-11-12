@@ -1,0 +1,32 @@
+{
+  "n_images": 512,
+  "split": "test",
+  "pixel_confusion_sum": [
+    [
+      72982518,
+      239614
+    ],
+    [
+      132199,
+      2143141
+    ]
+  ],
+  "pixel_confusion_order": {
+    "rows": "reference",
+    "columns": "prediction",
+    "classes": [
+      "background",
+      "fiber"
+    ]
+  },
+  "mean": {
+    "dice": 0.9210482579556114,
+    "iou": 0.8598325867962603,
+    "precision": 0.9031000525941557,
+    "recall": 0.9451870587692427,
+    "cldice": 0.9500312607767056,
+    "centerline_f1_2px": 0.9518664634817098
+  },
+  "checkpoint": "C:\\Users\\jjiang38\\Desktop\\Junchi\\Crossing\\CottonCross\\runs\\ablation_v1_full_s42\\best.pt",
+  "protocol": "v1: mask > 0.5 for Dice/clDice; joint center/mask threshold and historical skeleton for F1, tolerance 2 px"
+}

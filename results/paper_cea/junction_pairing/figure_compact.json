@@ -1,0 +1,19 @@
+{
+  "source_pdf": "docs\\figures\\Figure_learned_pairing.pdf",
+  "source_sha256": "710f634a02dbcbab0c1cd51699d4155ee40d539dbe6fe37f0a00e1aa68d3c0f4",
+  "width_mm": 155,
+  "height_mm": 81,
+  "source_height_mm": 150,
+  "reused_panels": [
+    "validation image",
+    "port masks",
+    "test/00173 tracks"
+  ],
+  "omitted_panels": [
+    "validation cost sweep",
+    "per-layout scores",
+    "probability matrix"
+  ],
+  "test_summary_sha256": "4ce54aacb667596aec281211854024368162d8dbbbaed48bbd2eb5c11119f89a",
+  "example_selection": "test canvas with the largest trajectory-F1 gain of learned over geometric pairing, seed 42, ties to the lower index"
+}

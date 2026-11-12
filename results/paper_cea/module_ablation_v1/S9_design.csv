@@ -1,0 +1,4 @@
+﻿Variant,Context,Rejection,Parameters
+Full BCFX-Net,Yes,Yes,"4,965,920"
+Without context,No,Yes,"4,672,459"
+Without rejection,Yes,No,"4,965,895"

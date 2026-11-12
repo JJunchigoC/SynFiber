@@ -1,0 +1,19 @@
+﻿Comparator,Metric,Mean pp,Median pp,Win,Tie,Loss,Win %
+ResUNet,Dice,+1.580,+1.306,397,21,94,77.5
+ResUNet,IoU,+2.607,+2.212,396,21,95,77.3
+ResUNet,Precision,+3.936,+3.253,483,21,8,94.3
+ResUNet,Recall,-1.340,-0.853,76,21,415,14.8
+ResUNet,clDice,+1.273,+0.741,352,25,135,68.8
+ResUNet,CL F1,+1.440,+0.822,367,22,123,71.7
+CFX-Net,Dice,+1.070,+0.760,358,19,135,69.9
+CFX-Net,IoU,+1.736,+1.334,358,19,135,69.9
+CFX-Net,Precision,+3.159,+2.483,477,19,16,93.2
+CFX-Net,Recall,-1.508,-1.047,60,19,433,11.7
+CFX-Net,clDice,+0.784,+0.234,298,24,190,58.2
+CFX-Net,CL F1,+0.890,+0.267,325,22,165,63.5
+Classical,Dice,+25.939,+21.721,510,0,2,99.6
+Classical,IoU,+34.019,+31.034,510,0,2,99.6
+Classical,Precision,+17.928,+13.615,483,0,29,94.3
+Classical,Recall,+31.705,+28.837,505,0,7,98.6
+Classical,clDice,+24.104,+19.591,502,0,10,98.0
+Classical,CL F1,+26.935,+23.261,509,0,3,99.4

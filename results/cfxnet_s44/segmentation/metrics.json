@@ -1,0 +1,324 @@
+{
+  "pixel": {
+    "dice": {
+      "mean": 0.9080750239870106,
+      "low": 0.8992643885218955,
+      "high": 0.91562901704605,
+      "std": 0.0923691505381241,
+      "n": 512
+    },
+    "iou": {
+      "mean": 0.8411228708899824,
+      "low": 0.8307619619215817,
+      "high": 0.8509687620179923,
+      "std": 0.11691486178920713,
+      "n": 512
+    },
+    "precision": {
+      "mean": 0.8727046255379077,
+      "low": 0.8619180446227034,
+      "high": 0.882563795586914,
+      "std": 0.11929604500456417,
+      "n": 512
+    },
+    "recall": {
+      "mean": 0.9539352950598791,
+      "low": 0.9460047639331688,
+      "high": 0.9601629158795171,
+      "std": 0.08150170313350501,
+      "n": 512
+    },
+    "cldice": {
+      "mean": 0.9418569394296353,
+      "low": 0.9331534958758319,
+      "high": 0.948861001304525,
+      "std": 0.08835566271984607,
+      "n": 512
+    },
+    "centerline_f1_2px": {
+      "mean": 0.9448687724378706,
+      "low": 0.9373523351575821,
+      "high": 0.9510773558813005,
+      "std": 0.0773738865077966,
+      "n": 512
+    },
+    "centerline_f1_3px": {
+      "mean": 0.9491090877884224,
+      "low": 0.9415440912783182,
+      "high": 0.9552798757253375,
+      "std": 0.07667456248666117,
+      "n": 512
+    },
+    "assd_px": {
+      "mean": 2.3266028850376212,
+      "low": 2.0437546053093354,
+      "high": 2.6267574030660796,
+      "std": 3.195336003184623,
+      "n": 488
+    },
+    "overlap_dice": {
+      "mean": 0.5172689907981302,
+      "low": 0.5006538538606096,
+      "high": 0.5350675143377737,
+      "std": 0.1966611743654682,
+      "n": 512
+    },
+    "betti0_error": {
+      "mean": 1.34765625,
+      "low": 1.216748046875,
+      "high": 1.4727050781249997,
+      "std": 1.510638845368088,
+      "n": 512
+    }
+  },
+  "heatmap_points": {
+    "tp": 983,
+    "fp": 934,
+    "fn": 164,
+    "precision": 0.5127803860198227,
+    "recall": 0.8570183086312119,
+    "f1": 0.641644908616188,
+    "mean_distance": 1.661809956897517
+  },
+  "graph_points": {
+    "tp": 570,
+    "fp": 145,
+    "fn": 577,
+    "precision": 0.7972027972027972,
+    "recall": 0.4969485614646905,
+    "f1": 0.6122448979591837,
+    "mean_distance": 1.2522923257649876
+  },
+  "complete_points": {
+    "tp": 691,
+    "fp": 1226,
+    "fn": 106,
+    "precision": 0.3604590505998957,
+    "recall": 0.8670012547051443,
+    "f1": 0.5092114959469418,
+    "mean_distance": 1.7266041090198285,
+    "reading": "quote recall only; precision is depressed by correct detections of clipped crossings"
+  },
+  "instances": {
+    "tp": 1135,
+    "fp": 1437,
+    "fn": 114,
+    "precision": 0.44129082426127525,
+    "recall": 0.9087269815852682,
+    "f1": 0.5940853179795865,
+    "mean_distance": 0.0,
+    "mean_matched_f1": 0.7858085142101419,
+    "definition": "one-to-one trajectory match at centerline F1 >= 0.5, tolerance 2 px"
+  },
+  "heatmap_ap": 0.6305462334822651,
+  "heatmap_pr_curve": [
+    {
+      "threshold": 0.05,
+      "precision": 0.5127803860198227,
+      "recall": 0.8570183086312119,
+      "f1": 0.641644908616188
+    },
+    {
+      "threshold": 0.1,
+      "precision": 0.5127803860198227,
+      "recall": 0.8570183086312119,
+      "f1": 0.641644908616188
+    },
+    {
+      "threshold": 0.15,
+      "precision": 0.5127803860198227,
+      "recall": 0.8570183086312119,
+      "f1": 0.641644908616188
+    },
+    {
+      "threshold": 0.2,
+      "precision": 0.5127803860198227,
+      "recall": 0.8570183086312119,
+      "f1": 0.641644908616188
+    },
+    {
+      "threshold": 0.25,
+      "precision": 0.5127803860198227,
+      "recall": 0.8570183086312119,
+      "f1": 0.641644908616188
+    },
+    {
+      "threshold": 0.3,
+      "precision": 0.5127803860198227,
+      "recall": 0.8570183086312119,
+      "f1": 0.641644908616188
+    },
+    {
+      "threshold": 0.35,
+      "precision": 0.5127803860198227,
+      "recall": 0.8570183086312119,
+      "f1": 0.641644908616188
+    },
+    {
+      "threshold": 0.39999999999999997,
+      "precision": 0.5127803860198227,
+      "recall": 0.8570183086312119,
+      "f1": 0.641644908616188
+    },
+    {
+      "threshold": 0.44999999999999996,
+      "precision": 0.5127803860198227,
+      "recall": 0.8570183086312119,
+      "f1": 0.641644908616188
+    },
+    {
+      "threshold": 0.49999999999999994,
+      "precision": 0.5127803860198227,
+      "recall": 0.8570183086312119,
+      "f1": 0.641644908616188
+    },
+    {
+      "threshold": 0.5499999999999999,
+      "precision": 0.5556192660550459,
+      "recall": 0.8448125544899738,
+      "f1": 0.6703562781044621
+    },
+    {
+      "threshold": 0.6,
+      "precision": 0.6046065259117083,
+      "recall": 0.8238884045335658,
+      "f1": 0.6974169741697417
+    },
+    {
+      "threshold": 0.65,
+      "precision": 0.6468906361686919,
+      "recall": 0.7890148212728858,
+      "f1": 0.7109190887666929
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.68559670781893,
+      "recall": 0.7262423714036618,
+      "f1": 0.7053344623200677
+    },
+    {
+      "threshold": 0.75,
+      "precision": 0.721875,
+      "recall": 0.6041848299912816,
+      "f1": 0.6578073089700996
+    },
+    {
+      "threshold": 0.7999999999999999,
+      "precision": 0.765,
+      "recall": 0.4001743679163034,
+      "f1": 0.5254722381224957
+    },
+    {
+      "threshold": 0.85,
+      "precision": 0.8458149779735683,
+      "recall": 0.16739319965126417,
+      "f1": 0.2794759825327511
+    },
+    {
+      "threshold": 0.9,
+      "precision": 0.875,
+      "recall": 0.012205754141238012,
+      "f1": 0.02407566638005159
+    },
+    {
+      "threshold": 0.95,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  ],
+  "pairing": {
+    "pair_accuracy": 0.8595375722543352,
+    "committed_pairs": 1730,
+    "abstention_rate": 0.0,
+    "definition": "fraction of the crossing pairings the linker committed to that join two ports of the same ground-truth fiber; read with abstention_rate"
+  },
+  "length_cv": {
+    "mean": 0.47803222064085876,
+    "low": 0.45026107266886656,
+    "high": 0.5050168750333192,
+    "std": 0.3084109037085041,
+    "n": 482
+  },
+  "length_relative_error": {
+    "mean": NaN,
+    "low": NaN,
+    "high": NaN,
+    "n": 0
+  },
+  "by_case": {
+    "acute": {
+      "n": 72,
+      "dice": 0.9181726695290584,
+      "cldice": 0.9526265152064172,
+      "crossing_f1": 0.597752808988764
+    },
+    "cross": {
+      "n": 86,
+      "dice": 0.9090020670730775,
+      "cldice": 0.9436568816660055,
+      "crossing_f1": 0.6713947990543735
+    },
+    "empty": {
+      "n": 24,
+      "dice": 0.875,
+      "cldice": 0.875,
+      "crossing_f1": 0.0
+    },
+    "multi": {
+      "n": 67,
+      "dice": 0.9193650610925286,
+      "cldice": 0.9488293790129174,
+      "crossing_f1": 0.6875
+    },
+    "near_miss": {
+      "n": 37,
+      "dice": 0.9237162657519289,
+      "cldice": 0.9629738146052796,
+      "crossing_f1": 0.42276422764227645
+    },
+    "orthogonal": {
+      "n": 49,
+      "dice": 0.8990178622037032,
+      "cldice": 0.9400648533761852,
+      "crossing_f1": 0.6180257510729614
+    },
+    "parallel": {
+      "n": 33,
+      "dice": 0.9047170004366167,
+      "cldice": 0.938770161375306,
+      "crossing_f1": 0.5371900826446281
+    },
+    "random": {
+      "n": 144,
+      "dice": 0.9025646188789023,
+      "cldice": 0.9391872180191372,
+      "crossing_f1": 0.679474216380182
+    }
+  },
+  "split": "test",
+  "n": 512,
+  "method": "angle_joint",
+  "tag": "cfxnet_s44",
+  "checkpoint": "C:\\Users\\jjiang38\\Desktop\\Junchi\\CottonCross\\runs\\cfxnet_s44\\best.pt",
+  "architecture": "cfxnet",
+  "inference_ms_mean": 45.40079599246383,
+  "inference_ms_median": 47.31297492980957,
+  "point_tolerance_px": 6,
+  "linker": {
+    "costs": {
+      "angle": 1.0,
+      "embedding": 0.6,
+      "intensity": 0.25,
+      "support": 0.2,
+      "overlap": 0.0,
+      "moments": 0.1
+    },
+    "margin_threshold": 0.0,
+    "angle_limit": 40.0,
+    "unmatched": 0.9,
+    "protocol": "fixed shared geometry settings; angle_joint does not use embeddings; no revision test tuning"
+  },
+  "margin_threshold_override": 0.0,
+  "domain": "held-out procedural synthetic canvases; NOT real-plate accuracy"
+}

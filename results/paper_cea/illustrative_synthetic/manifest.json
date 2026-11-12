@@ -1,0 +1,28 @@
+[
+  {
+    "id": "train/00000",
+    "split": "train",
+    "image": "train/00000.png",
+    "target": "train/00000.npz",
+    "meta": "train/00000.json",
+    "seed": 20261016,
+    "case": "cross",
+    "size": 384,
+    "crossings": 1,
+    "complete_crossings": 1,
+    "fibers": 2
+  },
+  {
+    "id": "train/00001",
+    "split": "train",
+    "image": "train/00001.png",
+    "target": "train/00001.npz",
+    "meta": "train/00001.json",
+    "seed": 20261017,
+    "case": "near_miss",
+    "size": 384,
+    "crossings": 1,
+    "complete_crossings": 0,
+    "fibers": 2
+  }
+]

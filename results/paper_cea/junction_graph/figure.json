@@ -1,0 +1,32 @@
+{
+ "figure": "docs/figures/Figure_junction_graph.pdf",
+ "width_mm": 155.0,
+ "height_mm": 178.0,
+ "example": [
+  {
+   "id": "test/00010",
+   "case": "orthogonal",
+   "retained_traces": 0,
+   "adopted_traces": 2,
+   "fibers": 2,
+   "crossings": 1,
+   "zhang_suen_block_yx": [
+    224,
+    143
+   ]
+  },
+  {
+   "id": "test/00173",
+   "case": "near_miss",
+   "retained_traces": 2,
+   "adopted_traces": 2,
+   "fibers": 2,
+   "crossings": 0
+  }
+ ],
+ "example_rule": "BCFX-Net seed 42. Gain: crossing layouts with at least one heatmap-grown junction, largest trajectory-F1 gain (adopted minus retained). Loss: largest trajectory-F1 loss over all canvases. Ties to the lower canvas index.",
+ "sources": {
+  "results/paper_cea/junction_graph/test/summary.json": "acfa050caa6bcac9f15baf499087509140bbc2bb1470dc0ec17cb3e2de631c2d",
+  "results/paper_cea/junction_graph/val/missed_crossings.json": "e7b6a909211571c66da47129087577d923cf852e6c842abd0d80438db1b57a25"
+ }
+}

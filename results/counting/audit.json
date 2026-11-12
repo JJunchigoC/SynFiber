@@ -1,0 +1,50 @@
+{
+  "bcfxnet": {
+    "n": 64,
+    "correct": 61,
+    "under": 3,
+    "over": 0,
+    "accuracy": 0.953125,
+    "mae": 0.0625,
+    "source": "C:\\Users\\jjiang38\\Desktop\\Junchi\\Crossing\\CottonCross_before_v1_restore_20261016\\results\\geocount_primary\\bcfxnet.json",
+    "sha256": "a12aba139b1415a88e9d19f0bfc71309d64939e1ac61979ee68603a6adbc67c5",
+    "aggregation": "Argmax of mean of three seed posteriors; pooled over 64 outer-held-out photographs.",
+    "seed_correct": [
+      58,
+      60,
+      57
+    ]
+  },
+  "resunet": {
+    "n": 64,
+    "correct": 56,
+    "under": 5,
+    "over": 3,
+    "accuracy": 0.875,
+    "mae": 0.125,
+    "source": "C:\\Users\\jjiang38\\Desktop\\Junchi\\Crossing\\CottonCross_before_v1_restore_20261016\\results\\geocount_primary\\resunet.json",
+    "sha256": "1eb8d7f98f971d56c6da135c54b67183d6bacdd40f98002edf5eae9b41b027f8",
+    "aggregation": "Argmax of mean of three seed posteriors; pooled over 64 outer-held-out photographs.",
+    "seed_correct": [
+      50,
+      54,
+      57
+    ]
+  },
+  "cfxnet": {
+    "n": 64,
+    "correct": 54,
+    "under": 5,
+    "over": 5,
+    "accuracy": 0.84375,
+    "mae": 0.15625,
+    "source": "C:\\Users\\jjiang38\\Desktop\\Junchi\\Crossing\\CottonCross_before_v1_restore_20261016\\results\\geocount_primary\\cfxnet.json",
+    "sha256": "f3e20ce2255beb1a4bd326f33d04b4592d1a8bed25029828b46d261299a22fbe",
+    "aggregation": "Argmax of mean of three seed posteriors; pooled over 64 outer-held-out photographs.",
+    "seed_correct": [
+      53,
+      51,
+      50
+    ]
+  }
+}

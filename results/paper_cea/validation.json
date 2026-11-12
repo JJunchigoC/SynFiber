@@ -1,0 +1,103 @@
+{
+  "manuscript_pages": 25,
+  "standalone_package_compilation": true,
+  "package_pdf_text_matches_main": true,
+  "figures": [
+    {
+      "name": "Figure_1_workflow",
+      "tiff_pixels": [
+        4488,
+        2850
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "fonts_embedded": true
+    },
+    {
+      "name": "Figure_2_architecture",
+      "tiff_pixels": [
+        7480,
+        4000
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ],
+      "fonts_embedded": true
+    },
+    {
+      "name": "Figure_3_performance",
+      "tiff_pixels": [
+        7480,
+        4800
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ],
+      "fonts_embedded": true
+    },
+    {
+      "name": "Figure_4_scenarios",
+      "tiff_pixels": [
+        7480,
+        3600
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ],
+      "fonts_embedded": true
+    },
+    {
+      "name": "Figure_5_validation",
+      "tiff_pixels": [
+        7480,
+        2900
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ],
+      "fonts_embedded": true
+    },
+    {
+      "name": "Figure_6_natural_fibers",
+      "tiff_pixels": [
+        4488,
+        4800
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "fonts_embedded": true
+    }
+  ],
+  "unit_tests_passed": 6,
+  "material": "Natural fibers, confirmed by user; species unspecified",
+  "current_journal_guide": "HTTP 403; official Elsevier artwork and Highlights instructions verified",
+  "quantitative_evidence": "10 archived evaluations, 512 image records each; no retraining",
+  "references": 7,
+  "final_pdf_sha256": "c5d5b83298dd617fd389437dc81466fe41b08c7347cf2fe1462c1ba1018284fe",
+  "abstract_and_keywords_on_first_page": true,
+  "full_pdf_visual_review": true,
+  "final_package_matches_source": true,
+  "six_metric_evaluator_smoke_passed": true,
+  "figure6_review": {
+    "reviewed_test_crops": 19,
+    "selected_ids": [
+      "p067_i01",
+      "p074_i01",
+      "p066_i01"
+    ],
+    "selection": "favorable qualitative behaviors, explicitly disclosed",
+    "threshold": 0.5,
+    "learned_model_seed": 42,
+    "original_masks_unchanged": true,
+    "full_and_detail_views_verified": true,
+    "pdf_render_checked": true
+  }
+}

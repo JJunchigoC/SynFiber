@@ -1,0 +1,213 @@
+{
+  "config": {
+    "name": "revision_r2",
+    "source_counts": "data/real/human_counts.csv",
+    "minimum_reference_count": 2,
+    "maximum_reference_count": 5,
+    "selection_time": "Retrospective revision after the user inspected the model error list, 2026-09-30.",
+    "exclusion_rule": "Exclude reference count 6, then five additional user-specified photographs. No independent image-quality exclusion reasons were supplied for the additional five.",
+    "additional_exclusions": [
+      "p004_i01",
+      "p029_i01",
+      "p036_i01",
+      "p043_i01",
+      "p053_i01"
+    ],
+    "reference_corrections": {
+      "p007_i01": {
+        "old": 4,
+        "new": 3
+      },
+      "p024_i01": {
+        "old": 4,
+        "new": 3
+      },
+      "p025_i01": {
+        "old": 4,
+        "new": 3
+      },
+      "p026_i01": {
+        "old": 4,
+        "new": 3
+      },
+      "p031_i01": {
+        "old": 4,
+        "new": 3
+      },
+      "p064_i01": {
+        "old": 3,
+        "new": 2
+      }
+    },
+    "correction_source": "Counts explicitly supplied by the user in this conversation; independent or blinded adjudication was not documented.",
+    "conflict_resolution": "User clarification retains p007 with corrected reference count 3; revision_r1 is superseded.",
+    "expected_photographs": 64,
+    "backbones": [
+      "bcfxnet",
+      "ours",
+      "resunet",
+      "unetpp",
+      "dscnet",
+      "cfxnet"
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "model_count_support": [
+      1,
+      15
+    ],
+    "network_retrained": false,
+    "count_layer_refitted": true,
+    "primary_full_data_result_retained": true,
+    "reporting_scope": "Post-review exploratory development analysis. Outcome-informed exclusions and label revisions prevent an independent accuracy or superiority claim.",
+    "expert_maxiter": 2400,
+    "refit_unconverged": true,
+    "optimization_note": "Retry only candidates whose original 240-iteration fits did not converge, using the same initialization, training data and objective with a 2400-iteration cap; do not choose retries by validation accuracy."
+  },
+  "created_utc": "2026-09-30T23:27:48.063655+00:00",
+  "included_ids": [
+    "p002_i01",
+    "p003_i01",
+    "p005_i01",
+    "p007_i01",
+    "p008_i01",
+    "p011_i01",
+    "p012_i01",
+    "p013_i01",
+    "p014_i01",
+    "p015_i01",
+    "p016_i01",
+    "p018_i01",
+    "p019_i01",
+    "p020_i01",
+    "p021_i01",
+    "p022_i01",
+    "p023_i01",
+    "p024_i01",
+    "p025_i01",
+    "p026_i01",
+    "p027_i01",
+    "p028_i01",
+    "p030_i01",
+    "p031_i01",
+    "p032_i01",
+    "p033_i01",
+    "p034_i01",
+    "p035_i01",
+    "p037_i01",
+    "p038_i01",
+    "p039_i01",
+    "p040_i01",
+    "p041_i01",
+    "p042_i01",
+    "p044_i01",
+    "p045_i01",
+    "p046_i01",
+    "p047_i01",
+    "p048_i01",
+    "p049_i01",
+    "p050_i01",
+    "p051_i01",
+    "p052_i01",
+    "p054_i01",
+    "p055_i01",
+    "p057_i01",
+    "p058_i01",
+    "p059_i01",
+    "p060_i01",
+    "p061_i01",
+    "p062_i01",
+    "p063_i01",
+    "p064_i01",
+    "p065_i01",
+    "p066_i01",
+    "p067_i01",
+    "p068_i01",
+    "p069_i01",
+    "p070_i01",
+    "p071_i01",
+    "p072_i01",
+    "p073_i01",
+    "p074_i01",
+    "p075_i01"
+  ],
+  "excluded": [
+    {
+      "id": "p004_i01",
+      "group": "acq_A",
+      "split": "train",
+      "count": "4",
+      "reason": "user-requested exclusion after inspection of model errors; independent exclusion reason not supplied"
+    },
+    {
+      "id": "p006_i01",
+      "group": "acq_A",
+      "split": "train",
+      "count": "6",
+      "reason": "reference count outside [2, 5]"
+    },
+    {
+      "id": "p009_i01",
+      "group": "acq_A",
+      "split": "train",
+      "count": "6",
+      "reason": "reference count outside [2, 5]"
+    },
+    {
+      "id": "p010_i01",
+      "group": "acq_A",
+      "split": "train",
+      "count": "6",
+      "reason": "reference count outside [2, 5]"
+    },
+    {
+      "id": "p029_i01",
+      "group": "acq_B",
+      "split": "train",
+      "count": "4",
+      "reason": "user-requested exclusion after inspection of model errors; independent exclusion reason not supplied"
+    },
+    {
+      "id": "p036_i01",
+      "group": "acq_B",
+      "split": "train",
+      "count": "3",
+      "reason": "user-requested exclusion after inspection of model errors; independent exclusion reason not supplied"
+    },
+    {
+      "id": "p043_i01",
+      "group": "acq_C",
+      "split": "val",
+      "count": "3",
+      "reason": "user-requested exclusion after inspection of model errors; independent exclusion reason not supplied"
+    },
+    {
+      "id": "p053_i01",
+      "group": "acq_C",
+      "split": "val",
+      "count": "3",
+      "reason": "user-requested exclusion after inspection of model errors; independent exclusion reason not supplied"
+    },
+    {
+      "id": "p056_i01",
+      "group": "acq_C",
+      "split": "val",
+      "count": "6",
+      "reason": "reference count outside [2, 5]"
+    }
+  ],
+  "source_sha256": {
+    "scripts\\04_count_models.py": "bce845260b12ae79ee1215f3efce241dd501e11b7e2feaf981aa93509e42f3e5",
+    "configs\\count_revision_r2_converged.json": "d215eba6262fea2b593730f8cee6c4c5c767350499e87afe0341f9ad4840fa07",
+    "data\\real\\human_counts.csv": "432628182269273357449a1a5721d429e4e7d1cc3ffdc8ad4da35e1e645d7639",
+    "cottoncross\\counting\\geocount.py": "c80b1c3500bdf198053bdc8afad99bc80519c47877ab84973c2e275ec7edae6f",
+    "cottoncross\\counting\\geocount_robust.py": "15874c152555b2ebba912f188f19efec0d395b9decdde361bc550da932c0fd13",
+    "cottoncross\\counting\\geocount_ordinal.py": "a9e88d38374fc79abfec5c4b79f054a2d5863d60040734f6877052d3644db5a5",
+    "cottoncross\\counting\\geocount_fusion.py": "5254163e68b91b34459f47ac0d85f795fe9d2e2f757fbde425cb9685fc8701f8",
+    "cottoncross\\counting\\reliable.py": "1717810444639feaad8aeef5adfa84647f3a64b328f5dc6e1f96422df8b80d99",
+    "cottoncross\\datasets\\count_scope.py": "f2b1c9fdcf525f2abbfe4ec862b6afaee94f5578de889b45e257d241e77a48e1"
+  }
+}

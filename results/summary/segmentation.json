@@ -1,0 +1,135 @@
+{
+  "test_images": 512,
+  "rows": [
+    {
+      "model": "bcfxnet",
+      "label": "BCFX-Net (ours)",
+      "seeds": 3,
+      "parameters": 4965920,
+      "mean": [
+        0.9255396750876198,
+        0.9559909808154009,
+        0.9586709160958691
+      ],
+      "sd": [
+        0.004276454741103311,
+        0.0051196237706711304,
+        0.005088670101022536
+      ],
+      "per_seed": [
+        [
+          0.9288562762472607,
+          0.9597074828269848,
+          0.9612671275241266
+        ],
+        [
+          0.9270496836331228,
+          0.9581140935397449,
+          0.9619378216699936
+        ],
+        [
+          0.9207130653824762,
+          0.9501513660794733,
+          0.9528077990934871
+        ]
+      ]
+    },
+    {
+      "model": "resunet",
+      "label": "ResUNet",
+      "seeds": 3,
+      "parameters": 4661970,
+      "mean": [
+        0.9097364038186733,
+        0.943259810505483,
+        0.9442680365743311
+      ],
+      "sd": [
+        0.004375146795046182,
+        0.00506066461434111,
+        0.005008367584022999
+      ],
+      "per_seed": [
+        [
+          0.9142958801295737,
+          0.9490025256789054,
+          0.9498156771563577
+        ],
+        [
+          0.905572443992093,
+          0.9394523743074616,
+          0.9400794693673711
+        ],
+        [
+          0.9093408873343531,
+          0.941324531530082,
+          0.9429089631992644
+        ]
+      ]
+    },
+    {
+      "model": "cfxnet",
+      "label": "CFX-Net",
+      "seeds": 3,
+      "parameters": 8578388,
+      "mean": [
+        0.9148408466720207,
+        0.9481513227688247,
+        0.9497733432694714
+      ],
+      "sd": [
+        0.006082302599164595,
+        0.00552984031418209,
+        0.0043990813101338925
+      ],
+      "per_seed": [
+        [
+          0.9198553638045547,
+          0.9522284002834855,
+          0.953370532651344
+        ],
+        [
+          0.916592152224497,
+          0.9503686285933535,
+          0.9510807247191992
+        ],
+        [
+          0.9080750239870106,
+          0.9418569394296353,
+          0.9448687724378706
+        ]
+      ]
+    },
+    {
+      "model": "classical",
+      "label": "Classical",
+      "seeds": 1,
+      "parameters": 0,
+      "mean": [
+        0.6661543895433917,
+        0.714949750714817,
+        0.6893248988606588
+      ],
+      "sd": null,
+      "per_seed": [
+        [
+          0.6661543895433917,
+          0.714949750714817,
+          0.6893248988606588
+        ]
+      ]
+    }
+  ],
+  "input_sha256": {
+    "results/bcfxnet_s42/segmentation/per_image.json": "13a6fddbe2e7d18a5aadfbb1f776e73727ce17a14066e188161c7534176341ea",
+    "results/bcfxnet_s43/segmentation/per_image.json": "7cfe70bfe2b685b1f1115371d86ca5f03796eaf26ccc86549d32dc84df5e4bd3",
+    "results/bcfxnet_s44/segmentation/per_image.json": "ef835ebba4d6f1ee37d8501c2e5f5cdaef7c633c9725bf065cf001fbee539448",
+    "results/resunet_s42/segmentation/per_image.json": "ad96b9baf3fd796dcfdef056b0661c85860f3337f67addfcdda6f1bd871354ad",
+    "results/resunet_s43/segmentation/per_image.json": "0eeca24c64d5fb3275aa6da3d8c417f5a9012cd671fb2858425d9a34933ef321",
+    "results/resunet_s44/segmentation/per_image.json": "0a5e49ba0c8905ce324c790867fbf5e8957a6aa7bce5b6a95cce8b4e8feda5ba",
+    "results/cfxnet_s42/segmentation/per_image.json": "4f040f1a780c642a5191d98ff80c3778eac17d56e2853f713285d25d88183e92",
+    "results/cfxnet_s43/segmentation/per_image.json": "c398505a4c52ff334e3267d235d187a47f27c79881b02ce6bbfe86ca4ff39492",
+    "results/cfxnet_s44/segmentation/per_image.json": "bef61f1e44040b5a2db0d41074ff78d3084bea61660b153b544dfb8cd202e715",
+    "results/classical/segmentation/per_image.json": "d4c69c9cdbc2cb7fc47843081d9f2ab07496fcd7056498e169576f875736d1e5"
+  }
+}

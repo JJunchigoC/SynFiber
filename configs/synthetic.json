@@ -1,0 +1,17 @@
+{
+  "size": 384,
+  "plate_size": 1024,
+  "counts": [
+    4096,
+    256,
+    512
+  ],
+  "plate_count": 0,
+  "staple": 710.0331190552248,
+  "arm_pixels": 56.0,
+  "seed": 1000,
+  "carrier_probability": 0.75,
+  "equal_length": true,
+  "require_complete": true,
+  "interference": true
+}
