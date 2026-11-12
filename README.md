@@ -19,7 +19,7 @@
 
 ---
 
-## ✨ Why CottonCross?
+## ✨ Why?
 
 Natural fibers are traded on their length, fineness and maturity, but measuring them usually needs a laboratory instrument. A smartphone photograph is cheap and available anywhere. Turning it into fiber-level measurements is hard, though, for three reasons:
 
