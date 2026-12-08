@@ -1,4 +1,3 @@
-"""Check statistical units and accounting in the supplemental archived analysis."""
 import importlib.util
 from pathlib import Path
 import unittest
