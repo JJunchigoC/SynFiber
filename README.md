@@ -47,24 +47,6 @@ flowchart LR
     R -. trains .-> C
 ```
 
----
-
-## 📈 Results at a glance
-
-<p align="center"><img src="docs/images/results_at_a_glance.png" width="95%" alt="Key results"></p>
-
-<p align="center"><img src="docs/images/segmentation_results.png" width="80%" alt="Segmentation by layout and per canvas"></p>
-
-BCFX-Net has the best Dice and centerline F1 in **every** fiber layout and scores higher than both baselines on most individual test canvases (sign test, *p* < 10⁻²³), while using **42% fewer parameters** than CFX-Net.
-
-### On real smartphone photographs
-
-<p align="center"><img src="docs/images/real_photos.jpg" width="95%" alt="Real photographs"></p>
-
-BCFX-Net keeps faint fibers continuous, keeps both fibers at a crossing and ignores debris on the board.
-
----
-
 ## 🔬 How it works
 
 <details open>
