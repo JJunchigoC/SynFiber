@@ -1,29 +1,3 @@
-"""Label-first synthetic generation for cotton fiber crossings.
-
-The generation direction is inverted with respect to a conventional annotation pipeline:
-the geometry (and therefore the label) is sampled FIRST, and the observation is rendered
-FROM that geometry.  Every image/label pair is exact by construction and costs nothing
-to annotate.
-
-Three properties distinguish this generator from a generic curve simulator:
-
-* **Equal-staple prior.**  Every fiber is a worm-like chain integrated to exactly
-  `staple_pixels` of arc length, because the specimen fibers are all cut to the same
-  35 mm staple.  Length is a hard constraint of the sampler, not a random draw.
-
-* **Guaranteed complete crossings.**  At least one crossing per canvas is *verified*
-  complete: its intersection point is interior by `margin`, and all four arms remain
-  inside the canvas for at least `arm_pixels` of arc length.  Canvases that fail the
-  check are resampled, so the network never has to learn a crossing from a clipped one.
-
-* **Background-carrier rendering.**  The substrate comes from real *training-split*
-  tiles whose thin bright structures have been removed morphologically, so grain,
-  speckle and illumination statistics are real while the fiber content is synthetic.
-
-Emitted labels (all exact, all free):
-  mask, center, joint heatmap, 4 orientation moments, overlap multiplicity,
-  per-instance centerlines, crossing coordinates + completeness flags, instance id map.
-"""
 from __future__ import annotations
 
 import argparse
