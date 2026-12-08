@@ -11,8 +11,6 @@
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
 
-[Paper (preprint)](paper/CottonCross_preprint.pdf) · [Quick start](#-quick-start) · [Results](#-results-at-a-glance) · [Reproduce the paper](#-reproducing-the-paper)
-
 <img src="docs/images/overview.png" width="92%" alt="Framework overview">
 
 </div>
