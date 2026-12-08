@@ -9,7 +9,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.6-EE4C2C?logo=pytorch&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-blue)
-![Paper](https://img.shields.io/badge/Paper-under%20review%20at%20COMPAG-orange)
+
 
 [Paper (preprint)](paper/CottonCross_preprint.pdf) · [Quick start](#-quick-start) · [Results](#-results-at-a-glance) · [Reproduce the paper](#-reproducing-the-paper)
 
@@ -183,45 +183,6 @@ python scripts/06_count.py --input new_photo.jpg --calibration outputs/new_calib
 
 `--holdout-group` fits without that batch and predicts it; without it, only the deployment model is fitted. At least three photographs with valid evidence are needed. For leave-one-batch-out evaluation, exclude each batch in turn and never fit and evaluate on the same photograph.
 
----
-
-## 🔁 Reproducing the paper
-
-```bash
-# Rebuild the segmentation, tracing and counting summaries from the saved per-image metrics
-python scripts/04_report.py
-
-# Recompute all count posteriors from the geometric evidence and per-fold calibration
-python scripts/08_verify_counting.py
-
-# Tests: weight compatibility, gradients, boundary handling and posterior checks (full suite needs local assets)
-python -m unittest discover -s tests -v
-```
-
-`08_verify_counting.py` checks the 192 photograph posteriors of the three front ends, confirms that calibration and evaluation photographs do not overlap, and reproduces **61/64** (BCFX-Net), **56/64** (ResUNet) and **54/64** (CFX-Net). It does not retrain networks, refit the calibration or rerun inference.
-
-The 64 counting photographs and the six manual count revisions are listed in `configs/count_scope.json`. This set was revised during the study and is not an independent external validation.
-
-<details>
-<summary><b>🏋️ Training from scratch</b></summary>
-<br>
-
-```bash
-# Configuration S: render 4096/256/512 training/validation/test canvases and train
-python scripts/01_prepare_data.py
-python scripts/02_train.py --only bcfxnet_s42 --out runs/retrained_bcfxnet_s42
-
-# Configuration C: separate 6144/256/512 canvases, endpoint labels and auxiliary losses
-python -m cottoncross.config_c.synthgen --out data/config_c --workers 4
-python -m cottoncross.config_c.trainer --config configs/config_c/bcfxnet_s42.json --synth data/config_c --out runs/retrained_c_bcfxnet_s42
-
-# Evaluate the original S weights on the archived regenerated S corpus
-python scripts/03_evaluate.py --only bcfxnet_s42 --data data/ablation_v1 --out results/recomputed_bcfxnet_s42
-```
-
-Synthetic backgrounds use only board tiles from the training-source photographs. The configuration-C renderer adds curl, short fibers, shared fiber segments and endpoint supervision. Original configurations and new outputs are kept separate, and scripts refuse to write into a non-empty output directory.
-
-**PairNet:**
 
 ```bash
 python scripts/tools/pairing_train.py extract --workers 4
@@ -236,21 +197,7 @@ New weights go to `runs/pairing_retrained/`, new metrics to `results/recomputed_
 If multiprocessing is unavailable (e.g. on some Windows set-ups), use `--workers 0`; the configuration-C renderer accepts it too.
 </details>
 
----
 
-## 🗺️ Paper-to-code map
-
-| Path | Content |
-|---|---|
-| `cottoncross/models.py`, `synthgen.py`, `trainer.py` | Configuration-S networks, renderer and training |
-| `cottoncross/junction_graph.py`, `pairing_model.py`, `tracing.py` | Junction reconstruction and PairNet tracing |
-| `cottoncross/config_c/` | Configuration-C network, renderer, losses, training and inference |
-| `cottoncross/counting/` | Counting evidence, probabilistic model and three-seed ensemble |
-| `results/paper_cea/` | Module ablation, graph reconstruction and pairing results on the regenerated corpus |
-| `results/counting/` | Counting evidence, batch calibrations and original per-photograph posteriors |
-| `docs/implementation_provenance.json` | Files recovered from earlier local versions, with checksums |
-
-[Implementation and reproduction notes](docs/PAPER_IMPLEMENTATION.md) list the exact parameters and known differences from the original runs. The original synthetic benchmark images of configuration S were not archived; the saved per-canvas results and the regenerated corpus are used separately, so the repository does not support a claim that every experiment has been reproduced from scratch.
 
 ---
 
